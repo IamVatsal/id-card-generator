@@ -405,7 +405,7 @@
                                     id="previewNameTop"
                                     class="text-[#D83B01] font-extrabold text-[24px] leading-tight tracking-tight"
                                 >
-                                    હરિસિંહ બાલુસિંહ મકવાણા
+                                    પટેલ હિતેષભાઈ મનુભાઈ
                                 </h3>
                                 <div
                                     class="text-[#1B1464] font-bold text-[12px] mt-0.5 py-1.5 mx-2"
@@ -964,7 +964,6 @@
             const photoInput = document.getElementById('photoInput');
 
             const previewName = document.getElementById('previewName');
-            const previewNameTop = document.getElementById('previewNameTop');
             const previewOccupation =
                 document.getElementById('previewOccupation');
             const previewSection = document.getElementById('previewSection');
@@ -990,7 +989,6 @@
             }
 
             bindInput(inputName, previewName);
-            bindInput(inputName, previewNameTop);
             bindInput(inputOccupation, previewOccupation);
             bindInput(inputSection, previewSection);
             bindInput(inputAddress, previewAddress);
@@ -1041,7 +1039,6 @@
                 inputMobile.value = '9999999999';
 
                 previewName.textContent = inputName.value;
-                previewNameTop.textContent = inputName.value;
                 previewOccupation.textContent = inputOccupation.value;
                 previewSection.textContent = inputSection.value;
                 previewAddress.textContent = inputAddress.value;
